@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpellBattles</string>
+    <string name="wallpaper_description">Fondo animado mágico generativo: partículas, runas arcanas y hechizos.</string>
+
+    <string name="tap_to_cast">Toca la pantalla para lanzar hechizos</string>
+    <string name="label_palette">Paleta mágica</string>
+    <string name="label_intensity">Intensidad</string>
+    <string name="label_speed">Velocidad</string>
+    <string name="label_touch">Tocar para lanzar hechizos</string>
+
+    <string name="palette_arcane">Arcano</string>
+    <string name="palette_fire">Fuego</string>
+    <string name="palette_frost">Hielo</string>
+    <string name="palette_nature">Natura</string>
+
+    <string name="btn_variation">✦ Generar nueva variación</string>
+    <string name="btn_apply">Aplicar como fondo</string>
+
+    <string name="toast_variation">Nueva variación generada</string>
+    <string name="toast_no_picker">No se pudo abrir el selector de fondos</string>
+</resources>

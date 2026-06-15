@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer arcane ring -->
+    <path
+        android:strokeColor="#C9A6FF"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:pathData="M24,54 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0" />
+
+    <!-- Inner ring -->
+    <path
+        android:strokeColor="#8A5BFF"
+        android:strokeWidth="1.8"
+        android:fillColor="#00000000"
+        android:pathData="M34,54 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0" />
+
+    <!-- Central sparkle (spell) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,36 L58,50 L72,54 L58,58 L54,72 L50,58 L36,54 L50,50 Z" />
+
+    <!-- Orbiting dots -->
+    <path android:fillColor="#E07BFF" android:pathData="M54,21 m-2.4,0 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0" />
+    <path android:fillColor="#7FE3FF" android:pathData="M87,54 m-2.4,0 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0" />
+    <path android:fillColor="#FFD15C" android:pathData="M54,87 m-2.4,0 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0" />
+    <path android:fillColor="#7CFF9D" android:pathData="M21,54 m-2.4,0 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0" />
+</vector>
